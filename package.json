@@ -1,0 +1,68 @@
+{
+  "name": "@lietuva-mcp/etar",
+  "version": "0.1.0",
+  "description": "Lithuania's Register of Legal Acts (e-tar.lt) for Claude and any MCP client: search acts and read one, its consolidated text or an article, from the official open data. Zero dependencies.",
+  "type": "module",
+  "imports": {
+    "#*": "./src/*.ts"
+  },
+  "license": "MIT",
+  "bin": {
+    "etar-mcp": "dist/main.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@11.6.0",
+  "scripts": {
+    "dev": "node src/main.ts",
+    "build": "tsc --noEmit && tsup",
+    "prepublishOnly": "npm run lint && npm test && npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "format": "biome check --write",
+    "lint": "biome check"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@types/node": "^24.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lietuva-mcp/etar.git"
+  },
+  "homepage": "https://github.com/lietuva-mcp/etar",
+  "bugs": {
+    "url": "https://github.com/lietuva-mcp/etar/issues"
+  },
+  "keywords": [
+    "e-tar",
+    "teises-aktai",
+    "legal-acts",
+    "law",
+    "legislation",
+    "lithuania",
+    "open-data",
+    "mcp",
+    "model-context-protocol",
+    "claude"
+  ],
+  "lietuva": {
+    "domain": "e-tar.lt",
+    "title": "Teisės aktų registras",
+    "kind": "Law",
+    "summary": "Search Lithuania's legal acts and read one, its consolidated text or an article.",
+    "description": "Search the Register of Legal Acts (e-tar.lt) by title words, type, adopting body, status and the day published, and read an act: its dates, status, consolidated versions and its text in force on any day, or one article of it, from the official open data on data.gov.lt.",
+    "tags": [
+      "law",
+      "government",
+      "open-data"
+    ],
+    "dataLicence": null
+  }
+}
