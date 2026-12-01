@@ -6,7 +6,7 @@ import { fields, heading, link, MISSING, quoted, table } from '#site/markdown'
 
 /** Whose data this is: the register, its keeper, and the portal it is published through. */
 const SOURCE =
-  'Teisės aktų registras (Register of Legal Acts), kept by the Office of the Seimas; open data from data.gov.lt'
+  'Teisės aktų registras (Register of Legal Acts), kept by the Office of the Seimas; open data from data.gov.lt under CC BY 4.0'
 
 const HEADER = ['TAR code', 'Title', 'Type', 'Adopted by', 'Adopted', 'Published', 'Status', 'Link']
 

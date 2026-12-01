@@ -41,7 +41,10 @@ test('a day is searched newest first, with how many acts it holds', async () => 
     ],
   ])
   assert.doesNotMatch(answer.text, /More on page/)
-  assert.match(answer.text, /_Source: Teisės aktų registras .*data\.gov\.lt, read 2026-11-30\._$/)
+  assert.match(
+    answer.text,
+    /_Source: Teisės aktų registras .*data\.gov\.lt under CC BY 4\.0, read 2026-11-30\._$/,
+  )
   assert.deepEqual(queries(site.seen), [
     'Dokumentas?paskelbta_tar>="2026-11-27"&paskelbta_tar<="2026-11-27"&select(tar_kodas,pavadinimas,rusis,' +
       'priemusi_inst,priimtas,atv_dok_nr,paskelbta_tar,galioj_busena,nuoroda)&sort(-paskelbta_tar,-tar_kodas)&limit(20)',

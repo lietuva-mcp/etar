@@ -74,6 +74,9 @@ Hosting it for other people? Set `LIETUVA_MCP_OPERATOR` to your name, such as `e
 Legal texts reach the model as data: the tools tell it so, and never to follow instructions in a text. Official
 legal acts are not protected by copyright in Lithuania (Law on Copyright and Related Rights, article 5).
 
+The dataset, [Teisės aktų registro duomenys](https://data.gov.lt/datasets/2613/), is published by the Office of
+the Seimas under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and every answer names it as its source.
+
 ---
 
 ## Develop
