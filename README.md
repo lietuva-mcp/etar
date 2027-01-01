@@ -8,6 +8,8 @@ the Constitution say in 2020?", and it reads the register's official open data.
 
 Zero dependencies: Node's own `fetch`, and nothing else.
 
+**Lietuviškai:** Teisės aktų registro (e-tar.lt) paieška pagal pavadinimą, rūšį, priėmusią instituciją, būseną ir datą bei paties akto tekstas: kokia redakcija galiojo bet kurią dieną arba vienas jo straipsnis. Kaip įsidiegti: [lietuva.dev/lt/mcp/etar](https://lietuva.dev/lt/mcp/etar).
+
 ---
 
 ## What it can do
