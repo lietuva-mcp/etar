@@ -1,6 +1,7 @@
 {
   "name": "@lietuva-mcp/etar",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.lietuva-mcp/etar",
   "description": "Lithuania's Register of Legal Acts (e-tar.lt) for Claude and any MCP client: search acts and read one, its consolidated text or an article, from the official open data. Zero dependencies.",
   "type": "module",
   "imports": {
@@ -36,7 +37,7 @@
     "type": "git",
     "url": "git+https://github.com/lietuva-mcp/etar.git"
   },
-  "homepage": "https://github.com/lietuva-mcp/etar",
+  "homepage": "https://lietuva.dev/mcp/etar",
   "bugs": {
     "url": "https://github.com/lietuva-mcp/etar/issues"
   },
@@ -50,7 +51,10 @@
     "open-data",
     "mcp",
     "model-context-protocol",
-    "claude"
+    "claude",
+    "mcp-server",
+    "lietuva",
+    "ai-agents"
   ],
   "lietuva": {
     "domain": "e-tar.lt",

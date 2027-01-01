@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lietuva-mcp/etar",
+  "title": "e-TAR: Lithuanian legal acts",
+  "description": "Search Lithuania's legal acts and read one: its text in force on any day, or one article.",
+  "websiteUrl": "https://lietuva.dev/mcp/etar",
+  "repository": {
+    "url": "https://github.com/lietuva-mcp/etar",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@lietuva-mcp/etar",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
